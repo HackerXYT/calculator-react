@@ -1,0 +1,44 @@
+.mainFlex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 10px;
+}
+
+.mainRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 10px;
+}
+
+.mainRow.full {
+  width: 140px;
+}
+
+.widthCustom {
+  width: 195px;
+}
+
+.mainRow.full button {
+  width: 100%;
+}
+
+.resultOptions div input {
+  text-align: right;
+}
+
+.resultOptions {
+  width: 140px;
+}
+
+html,
+body,
+#root,
+#root > div {
+  height: 100%;
+}
